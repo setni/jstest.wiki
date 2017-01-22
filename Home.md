@@ -5,7 +5,7 @@ This library is free to use and represent a good way to standardise the test pro
 <br><br>
 Example of using: <br>
 `
-var test = new jsTest();<br>
+var test = new jsTest();\n
 test.launchTest(<br>
     {<br>
         test1 : function() {<br>
