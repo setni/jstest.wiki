@@ -21,7 +21,7 @@ test.launchTest(
 ```
 
 ***
-
+#Documentation
 ## prototype JsTest(_int_ timer = 500)
 _int_ timer: time out between each test.<br>
 
