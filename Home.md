@@ -5,18 +5,18 @@ This library is free to use and represent a good way to standardise the test pro
 <br><br>
 Example of using: <br>
 `
-var test = new jsTest();
-test.launchTest(
-    {
-        test1 : function() {
-            console.log("hello world");
-        },
-        test2 : function() {
-            test.$.get('url.html');
-            // ......
-        }
-        // .....
-    }
-);
+var test = new jsTest();<br>
+test.launchTest(<br>
+    {<br>
+        test1 : function() {<br>
+            console.log("hello world");<br>
+        },<br>
+        test2 : function() {<br>
+            test.$.get('url.html');<br>
+            // ......<br>
+        }<br>
+        // .....<br>
+    }<br>
+);<br>
 `
 
