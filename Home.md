@@ -22,14 +22,22 @@ test.launchTest(
 
 ***
 #Documentation
-## prototype JsTest(_int_ timer = 500)
-_int_ timer: time out between each test (in millisecond).<br>
+## prototype JsTest(_bool_ jQuery = true)
+_bool_ jQuery, set false to disable the usage of distant jQuery. Usefull with no internet connection<br>
+
+###public int getTimer()
+
+Return the current timer.
 
 ###public void launchTest(_object_ testList)
 
 _object_ testList: list of all test you need to launch.
 
+###public void setTimer(_int_ timer)
+
+_int_ set different timer in milliseconds (default 500) between each test.
+
 ###public object $
 
-The jQuery 3.1.1 instance of the JsTest
+The jQuery 3.1.1 instance of the JsTest, if jQuery parameter is set to false in the constructor, the object is empty.
 
